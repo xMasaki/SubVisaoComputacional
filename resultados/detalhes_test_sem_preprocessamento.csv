@@ -1,0 +1,106 @@
+arquivo;empresa;empresa_identificada;campo;esperado;extraido;acerto;confianca;sinalizado
+enel_01.jpg;ENEL;ENEL;logradouro;Rua Santos Dumont;R. Santos Dumont;True;94.7;False
+enel_01.jpg;ENEL;ENEL;numero;1654;1654;True;93.0;False
+enel_01.jpg;ENEL;ENEL;complemento;Apto 85;Apto 85;True;95.0;False
+enel_01.jpg;ENEL;ENEL;bairro;Vila Operária;Vila Operária;True;95.5;False
+enel_01.jpg;ENEL;ENEL;cidade;Uberlândia;Uberlândia;True;92.0;False
+enel_01.jpg;ENEL;ENEL;uf;MG;MG;True;92.0;False
+enel_01.jpg;ENEL;ENEL;cep;82525-174;82525-174;True;89.0;False
+enel_02.jpg;ENEL;ENEL;logradouro;Travessa Quinze de Novembro;;False;0.0;True
+enel_02.jpg;ENEL;ENEL;numero;2672;;False;0.0;True
+enel_02.jpg;ENEL;ENEL;complemento;;;True;0.0;False
+enel_02.jpg;ENEL;ENEL;bairro;Parque Industrial;;False;0.0;True
+enel_02.jpg;ENEL;ENEL;cidade;Santos;;False;0.0;True
+enel_02.jpg;ENEL;ENEL;uf;SP;;False;0.0;True
+enel_02.jpg;ENEL;ENEL;cep;79971-159;;False;0.0;True
+enel_03.jpg;ENEL;ENEL;logradouro;Rua José Bonifácio;;False;0.0;True
+enel_03.jpg;ENEL;ENEL;numero;724;;False;0.0;True
+enel_03.jpg;ENEL;ENEL;complemento;;;True;0.0;False
+enel_03.jpg;ENEL;ENEL;bairro;São José;;False;0.0;True
+enel_03.jpg;ENEL;ENEL;cidade;Goiânia;;False;0.0;True
+enel_03.jpg;ENEL;ENEL;uf;GO;;False;0.0;True
+enel_03.jpg;ENEL;ENEL;cep;19371-669;;False;0.0;True
+enel_04.jpg;ENEL;;logradouro;Rua das Hortênsias;;False;0.0;True
+enel_04.jpg;ENEL;;numero;2567;;False;0.0;True
+enel_04.jpg;ENEL;;complemento;Apto 85;;False;0.0;False
+enel_04.jpg;ENEL;;bairro;Jardim Santa Rita;;False;0.0;True
+enel_04.jpg;ENEL;;cidade;Curitiba;;False;0.0;True
+enel_04.jpg;ENEL;;uf;PR;;False;0.0;True
+enel_04.jpg;ENEL;;cep;42669-733;;False;0.0;True
+enel_05.jpg;ENEL;;logradouro;Travessa São Benedito;;False;0.0;True
+enel_05.jpg;ENEL;;numero;2710;;False;0.0;True
+enel_05.jpg;ENEL;;complemento;;;True;0.0;False
+enel_05.jpg;ENEL;;bairro;Morada do Sol;;False;0.0;True
+enel_05.jpg;ENEL;;cidade;Vitória;;False;0.0;True
+enel_05.jpg;ENEL;;uf;ES;;False;0.0;True
+enel_05.jpg;ENEL;;cep;78206-130;;False;0.0;True
+sabesp_01.jpg;SABESP;;logradouro;Travessa Marechal Deodoro;;False;0.0;True
+sabesp_01.jpg;SABESP;;numero;2723;;False;0.0;True
+sabesp_01.jpg;SABESP;;complemento;Apto 304;;False;0.0;False
+sabesp_01.jpg;SABESP;;bairro;Morada do Sol;;False;0.0;True
+sabesp_01.jpg;SABESP;;cidade;Curitiba;;False;0.0;True
+sabesp_01.jpg;SABESP;;uf;PR;;False;0.0;True
+sabesp_01.jpg;SABESP;;cep;82287-070;;False;0.0;True
+sabesp_02.jpg;SABESP;SABESP;logradouro;Praça Anita Garibaldi;PRAÇA ANITA GARIBALDI;True;95.0;False
+sabesp_02.jpg;SABESP;SABESP;numero;3012;3012;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;complemento;;;True;0.0;False
+sabesp_02.jpg;SABESP;SABESP;bairro;Jardim das Flores;JARDIM DAS FLORES;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;cidade;Londrina;LONDRINA;True;93.0;False
+sabesp_02.jpg;SABESP;SABESP;uf;PR;PR;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;cep;37014-419;37014-419;True;96.0;False
+sabesp_03.jpg;SABESP;;logradouro;Travessa Brasil;;False;0.0;True
+sabesp_03.jpg;SABESP;;numero;1903;;False;0.0;True
+sabesp_03.jpg;SABESP;;complemento;;;True;0.0;False
+sabesp_03.jpg;SABESP;;bairro;Vila Rica;;False;0.0;True
+sabesp_03.jpg;SABESP;;cidade;Campinas;;False;0.0;True
+sabesp_03.jpg;SABESP;;uf;SP;;False;0.0;True
+sabesp_03.jpg;SABESP;;cep;69582-000;;False;0.0;True
+sabesp_04.jpg;SABESP;SABESP;logradouro;Avenida dos Bandeirantes;AVENIDA DOS BANDEIRANTES;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;numero;1713;1713;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;complemento;;;True;0.0;False
+sabesp_04.jpg;SABESP;SABESP;bairro;Santa Cecília;SANTA CECÍLIA;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;cidade;São Paulo;SÃO PAULO;True;94.0;False
+sabesp_04.jpg;SABESP;SABESP;uf;SP;SP;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;cep;89832-111;89832-111;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;logradouro;Avenida Quinze de Novembro;AVENIDA QUINZE DE NOVEMBRO;True;95.8;False
+sabesp_05.jpg;SABESP;SABESP;numero;1671;1671;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;complemento;Casa 2;CASA 2;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;bairro;Jardim Paulista;JARDIM PAULISTA;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;cidade;Niterói;NITERÓI;True;93.0;False
+sabesp_05.jpg;SABESP;SABESP;uf;RJ;RJ;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;cep;99194-596;99194-596;True;96.0;False
+vivo_01.jpg;VIVO;VIVO;logradouro;Alameda Marechal Deodoro;Alameda Marechal Deodoro;True;95.0;False
+vivo_01.jpg;VIVO;VIVO;numero;2576;2576;True;92.0;False
+vivo_01.jpg;VIVO;VIVO;complemento;;;True;0.0;False
+vivo_01.jpg;VIVO;VIVO;bairro;Vila Esperança;Vila Esperança;True;96.0;False
+vivo_01.jpg;VIVO;VIVO;cidade;Recife;Recife;True;80.0;False
+vivo_01.jpg;VIVO;VIVO;uf;PE;PE;True;40.0;True
+vivo_01.jpg;VIVO;VIVO;cep;37978-736;37978-736;True;96.0;False
+vivo_02.jpg;VIVO;VIVO;logradouro;Praça dos Bandeirantes;;False;0.0;True
+vivo_02.jpg;VIVO;VIVO;numero;2880;;False;0.0;True
+vivo_02.jpg;VIVO;VIVO;complemento;Apto 1502;;False;0.0;False
+vivo_02.jpg;VIVO;VIVO;bairro;Morada do Sol;;False;0.0;True
+vivo_02.jpg;VIVO;VIVO;cidade;Niterói;;False;0.0;True
+vivo_02.jpg;VIVO;VIVO;uf;RJ;;False;0.0;True
+vivo_02.jpg;VIVO;VIVO;cep;47518-791;;False;0.0;True
+vivo_03.jpg;VIVO;VIVO;logradouro;Avenida Castro Alves;Avenida Castro Alves;True;96.0;False
+vivo_03.jpg;VIVO;VIVO;numero;3322;3322;True;96.0;False
+vivo_03.jpg;VIVO;VIVO;complemento;Casa 1;Casa 1;True;94.0;False
+vivo_03.jpg;VIVO;VIVO;bairro;Vila Operária;Vila Operária;True;96.0;False
+vivo_03.jpg;VIVO;VIVO;cidade;São Paulo;São Paulo;True;93.5;False
+vivo_03.jpg;VIVO;VIVO;uf;SP;SP;True;83.0;False
+vivo_03.jpg;VIVO;VIVO;cep;72556-438;72556-438;True;96.0;False
+vivo_04.jpg;VIVO;VIVO;logradouro;Travessa Barão de Mauá;Travessa Barão de Mauá;True;96.0;False
+vivo_04.jpg;VIVO;VIVO;numero;2150;2150;True;96.0;False
+vivo_04.jpg;VIVO;VIVO;complemento;Sala 7;Sala 7;True;93.0;False
+vivo_04.jpg;VIVO;VIVO;bairro;Jardim Paulista;Jardim Paulista;True;95.0;False
+vivo_04.jpg;VIVO;VIVO;cidade;Londrina;Londrina;True;93.0;False
+vivo_04.jpg;VIVO;VIVO;uf;PR;PR;True;44.0;True
+vivo_04.jpg;VIVO;VIVO;cep;92067-513;92067-513;True;96.0;False
+vivo_05.jpg;VIVO;VIVO;logradouro;Rua Rio Branco;;False;0.0;True
+vivo_05.jpg;VIVO;VIVO;numero;1778;;False;0.0;True
+vivo_05.jpg;VIVO;VIVO;complemento;Apto 304;;False;0.0;False
+vivo_05.jpg;VIVO;VIVO;bairro;Jardim Paulista;;False;0.0;True
+vivo_05.jpg;VIVO;VIVO;cidade;Ribeirão Preto;;False;0.0;True
+vivo_05.jpg;VIVO;VIVO;uf;SP;;False;0.0;True
+vivo_05.jpg;VIVO;VIVO;cep;73401-628;;False;0.0;True

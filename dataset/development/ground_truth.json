@@ -1,0 +1,182 @@
+{
+  "enel_01.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Rua das Orquídeas",
+      "numero": "3666",
+      "complemento": "Apto 85",
+      "bairro": "Morada do Sol",
+      "cidade": "Goiânia",
+      "uf": "GO",
+      "cep": "82949-430"
+    }
+  },
+  "enel_02.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Rua Getúlio Vargas",
+      "numero": "248",
+      "complemento": "",
+      "bairro": "Jardim Primavera",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "cep": "34313-661"
+    }
+  },
+  "enel_03.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Travessa das Hortênsias",
+      "numero": "89",
+      "complemento": "Bloco C",
+      "bairro": "Bela Vista",
+      "cidade": "Recife",
+      "uf": "PE",
+      "cep": "98357-419"
+    }
+  },
+  "enel_04.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "2418",
+      "complemento": "",
+      "bairro": "Vila Nova",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "cep": "19207-540"
+    }
+  },
+  "enel_05.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Praça das Hortênsias",
+      "numero": "2607",
+      "complemento": "",
+      "bairro": "Jardim Europa",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP",
+      "cep": "99249-060"
+    }
+  },
+  "sabesp_01.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Rua Santos Dumont",
+      "numero": "614",
+      "complemento": "Bloco B Apto 41",
+      "bairro": "Vila Operária",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "cep": "43035-699"
+    }
+  },
+  "sabesp_02.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Praça Barão de Mauá",
+      "numero": "84",
+      "complemento": "",
+      "bairro": "Bela Vista",
+      "cidade": "Manaus",
+      "uf": "AM",
+      "cep": "75389-618"
+    }
+  },
+  "sabesp_03.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Rua das Hortênsias",
+      "numero": "2228",
+      "complemento": "Apto 1502",
+      "bairro": "São José",
+      "cidade": "Recife",
+      "uf": "PE",
+      "cep": "24322-010"
+    }
+  },
+  "sabesp_04.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Alameda José Bonifácio",
+      "numero": "3483",
+      "complemento": "",
+      "bairro": "Jardim Primavera",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "cep": "67323-767"
+    }
+  },
+  "sabesp_05.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Travessa Santos Dumont",
+      "numero": "1613",
+      "complemento": "",
+      "bairro": "Morada do Sol",
+      "cidade": "Santos",
+      "uf": "SP",
+      "cep": "54479-554"
+    }
+  },
+  "vivo_01.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Avenida das Acácias",
+      "numero": "2733",
+      "complemento": "",
+      "bairro": "Cidade Nova",
+      "cidade": "Londrina",
+      "uf": "PR",
+      "cep": "85504-114"
+    }
+  },
+  "vivo_02.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Rua dos Bandeirantes",
+      "numero": "3386",
+      "complemento": "",
+      "bairro": "Jardim das Flores",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "cep": "74657-688"
+    }
+  },
+  "vivo_03.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Avenida dos Ipês",
+      "numero": "3820",
+      "complemento": "",
+      "bairro": "Santa Cecília",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "47964-377"
+    }
+  },
+  "vivo_04.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Avenida das Acácias",
+      "numero": "2678",
+      "complemento": "Apto 85",
+      "bairro": "Boa Vista",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP",
+      "cep": "47355-090"
+    }
+  },
+  "vivo_05.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Rua Rio Branco",
+      "numero": "2952",
+      "complemento": "Apto 1502",
+      "bairro": "Morada do Sol",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "cep": "17640-538"
+    }
+  }
+}

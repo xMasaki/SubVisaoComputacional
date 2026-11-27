@@ -1,0 +1,106 @@
+arquivo;empresa;empresa_identificada;campo;esperado;extraido;acerto;confianca;sinalizado
+enel_01.jpg;ENEL;ENEL;logradouro;Rua das Orquídeas;R. das Orquídeas;True;88.7;False
+enel_01.jpg;ENEL;ENEL;numero;3666;3666;True;93.0;False
+enel_01.jpg;ENEL;ENEL;complemento;Apto 85;Apto 85;True;96.0;False
+enel_01.jpg;ENEL;ENEL;bairro;Morada do Sol;Morada do Sol;True;96.0;False
+enel_01.jpg;ENEL;ENEL;cidade;Goiânia;Goiânia;True;96.0;False
+enel_01.jpg;ENEL;ENEL;uf;GO;GO;True;96.0;False
+enel_01.jpg;ENEL;ENEL;cep;82949-430;82949-430;True;96.0;False
+enel_02.jpg;ENEL;ENEL;logradouro;Rua Getúlio Vargas;R. Getúlio Vargas;True;94.7;False
+enel_02.jpg;ENEL;ENEL;numero;248;248;True;97.0;False
+enel_02.jpg;ENEL;ENEL;complemento;;;True;0.0;False
+enel_02.jpg;ENEL;ENEL;bairro;Jardim Primavera;Jardim Primavera;True;96.0;False
+enel_02.jpg;ENEL;ENEL;cidade;Rio de Janeiro;Rio de Janeiro;True;96.0;False
+enel_02.jpg;ENEL;ENEL;uf;RJ;RJ;True;96.0;False
+enel_02.jpg;ENEL;ENEL;cep;34313-661;34313-661;True;96.0;False
+enel_03.jpg;ENEL;ENEL;logradouro;Travessa das Hortênsias;Tv. das Hortênsias;True;96.0;False
+enel_03.jpg;ENEL;ENEL;numero;89;89;True;93.0;False
+enel_03.jpg;ENEL;ENEL;complemento;Bloco C;Bloco C;True;91.0;False
+enel_03.jpg;ENEL;ENEL;bairro;Bela Vista;Bela Vista;True;96.0;False
+enel_03.jpg;ENEL;ENEL;cidade;Recife;Recife;True;96.0;False
+enel_03.jpg;ENEL;ENEL;uf;PE;PE;True;96.0;False
+enel_03.jpg;ENEL;ENEL;cep;98357-419;98357-419;True;96.0;False
+enel_04.jpg;ENEL;ENEL;logradouro;Rua das Palmeiras;R. das Palmeiras;True;94.0;False
+enel_04.jpg;ENEL;ENEL;numero;2418;2418;True;96.0;False
+enel_04.jpg;ENEL;ENEL;complemento;;;True;0.0;False
+enel_04.jpg;ENEL;ENEL;bairro;Vila Nova;Vila Nova;True;96.0;False
+enel_04.jpg;ENEL;ENEL;cidade;Curitiba;Curitiba;True;96.0;False
+enel_04.jpg;ENEL;ENEL;uf;PR;PR;True;96.0;False
+enel_04.jpg;ENEL;ENEL;cep;19207-540;19207-540;True;96.0;False
+enel_05.jpg;ENEL;ENEL;logradouro;Praça das Hortênsias;Pç. das Hortênsias;True;96.0;False
+enel_05.jpg;ENEL;ENEL;numero;2607;2607;True;96.0;False
+enel_05.jpg;ENEL;ENEL;complemento;;;True;0.0;False
+enel_05.jpg;ENEL;ENEL;bairro;Jardim Europa;Jardim Europa;True;96.0;False
+enel_05.jpg;ENEL;ENEL;cidade;Ribeirão Preto;Ribeirão Preto;True;95.0;False
+enel_05.jpg;ENEL;ENEL;uf;SP;SP;True;95.0;False
+enel_05.jpg;ENEL;ENEL;cep;99249-060;99249-060;True;96.0;False
+sabesp_01.jpg;SABESP;SABESP;logradouro;Rua Santos Dumont;RUA SANTOS DUMONT;True;95.7;False
+sabesp_01.jpg;SABESP;SABESP;numero;614;614;True;96.0;False
+sabesp_01.jpg;SABESP;SABESP;complemento;Bloco B Apto 41;BLOCO B APTO 41;True;94.5;False
+sabesp_01.jpg;SABESP;SABESP;bairro;Vila Operária;VILA OPERÁRIA;True;96.0;False
+sabesp_01.jpg;SABESP;SABESP;cidade;Porto Alegre;PORTO ALEGRE;True;94.0;False
+sabesp_01.jpg;SABESP;SABESP;uf;RS;RS;True;96.0;False
+sabesp_01.jpg;SABESP;SABESP;cep;43035-699;43035-699;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;logradouro;Praça Barão de Mauá;PRAÇA BARÃO DE MAUÁ;True;95.9;False
+sabesp_02.jpg;SABESP;SABESP;numero;84;84;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;complemento;;;True;0.0;False
+sabesp_02.jpg;SABESP;SABESP;bairro;Bela Vista;BELA VISTA;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;cidade;Manaus;MANAUS;True;93.0;False
+sabesp_02.jpg;SABESP;SABESP;uf;AM;AM;True;96.0;False
+sabesp_02.jpg;SABESP;SABESP;cep;75389-618;75389-618;True;96.0;False
+sabesp_03.jpg;SABESP;SABESP;logradouro;Rua das Hortênsias;RUA DAS HORTÊNSIAS;True;93.0;False
+sabesp_03.jpg;SABESP;SABESP;numero;2228;2228;True;96.0;False
+sabesp_03.jpg;SABESP;SABESP;complemento;Apto 1502;APTO 1502;True;96.0;False
+sabesp_03.jpg;SABESP;SABESP;bairro;São José;SÃO JOSÉ;True;96.0;False
+sabesp_03.jpg;SABESP;SABESP;cidade;Recife;RECIFE;True;93.0;False
+sabesp_03.jpg;SABESP;SABESP;uf;PE;PE;True;96.0;False
+sabesp_03.jpg;SABESP;SABESP;cep;24322-010;24322-010;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;logradouro;Alameda José Bonifácio;ALAMEDA JOSÉ BONIFÁCIO;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;numero;3483;3483;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;complemento;;;True;0.0;False
+sabesp_04.jpg;SABESP;SABESP;bairro;Jardim Primavera;JARDIM PRIMAVERA;True;96.0;False
+sabesp_04.jpg;SABESP;SABESP;cidade;Porto Alegre;PORTO ALEGRE;True;94.5;False
+sabesp_04.jpg;SABESP;SABESP;uf;RS;RS;True;94.0;False
+sabesp_04.jpg;SABESP;SABESP;cep;67323-767;67323-767;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;logradouro;Travessa Santos Dumont;TRAVESSA SANTOS DUMONT;True;95.0;False
+sabesp_05.jpg;SABESP;SABESP;numero;1613;1613;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;complemento;;;True;0.0;False
+sabesp_05.jpg;SABESP;SABESP;bairro;Morada do Sol;MORADA DO SOL;True;96.0;False
+sabesp_05.jpg;SABESP;SABESP;cidade;Santos;SANTOS;True;94.5;False
+sabesp_05.jpg;SABESP;SABESP;uf;SP;SP;True;97.0;False
+sabesp_05.jpg;SABESP;SABESP;cep;54479-554;54479-554;True;96.0;False
+vivo_01.jpg;VIVO;VIVO;logradouro;Avenida das Acácias;Avenida das Acácias;True;95.3;False
+vivo_01.jpg;VIVO;VIVO;numero;2733;2733;True;93.0;False
+vivo_01.jpg;VIVO;VIVO;complemento;;;True;0.0;False
+vivo_01.jpg;VIVO;VIVO;bairro;Cidade Nova;Cidade Nova;True;96.0;False
+vivo_01.jpg;VIVO;VIVO;cidade;Londrina;Londrina;True;92.0;False
+vivo_01.jpg;VIVO;VIVO;uf;PR;PR;True;90.0;False
+vivo_01.jpg;VIVO;VIVO;cep;85504-114;85504-114;True;96.0;False
+vivo_02.jpg;VIVO;VIVO;logradouro;Rua dos Bandeirantes;Rua dos Bandeirantes;True;95.7;False
+vivo_02.jpg;VIVO;VIVO;numero;3386;3386;True;93.0;False
+vivo_02.jpg;VIVO;VIVO;complemento;;;True;0.0;False
+vivo_02.jpg;VIVO;VIVO;bairro;Jardim das Flores;Jardim das Flores;True;96.0;False
+vivo_02.jpg;VIVO;VIVO;cidade;Brasília;Brasília;True;93.0;False
+vivo_02.jpg;VIVO;VIVO;uf;DF;DF;True;93.0;False
+vivo_02.jpg;VIVO;VIVO;cep;74657-688;74657-688;True;96.0;False
+vivo_03.jpg;VIVO;VIVO;logradouro;Avenida dos Ipês;Avenida dos Ipês;True;92.0;False
+vivo_03.jpg;VIVO;VIVO;numero;3820;3820;True;93.0;False
+vivo_03.jpg;VIVO;VIVO;complemento;;;True;0.0;False
+vivo_03.jpg;VIVO;VIVO;bairro;Santa Cecília;Santa Cecília;True;93.5;False
+vivo_03.jpg;VIVO;VIVO;cidade;Campinas;Campinas;True;93.0;False
+vivo_03.jpg;VIVO;VIVO;uf;SP;SP;True;92.0;False
+vivo_03.jpg;VIVO;VIVO;cep;47964-377;47964-377;True;96.0;False
+vivo_04.jpg;VIVO;VIVO;logradouro;Avenida das Acácias;Avenida das Acácias;True;96.0;False
+vivo_04.jpg;VIVO;VIVO;numero;2678;2678;True;96.0;False
+vivo_04.jpg;VIVO;VIVO;complemento;Apto 85;Apto 85;True;94.5;False
+vivo_04.jpg;VIVO;VIVO;bairro;Boa Vista;Boa Vista;True;95.5;False
+vivo_04.jpg;VIVO;VIVO;cidade;Ribeirão Preto;Ribeirão Preto;True;94.5;False
+vivo_04.jpg;VIVO;VIVO;uf;SP;SP;True;92.0;False
+vivo_04.jpg;VIVO;VIVO;cep;47355-090;47355-090;True;96.0;False
+vivo_05.jpg;VIVO;VIVO;logradouro;Rua Rio Branco;Rua Rio Branco;True;95.8;False
+vivo_05.jpg;VIVO;VIVO;numero;2952;2952;True;96.0;False
+vivo_05.jpg;VIVO;VIVO;complemento;Apto 1502;Apto 1502;True;94.5;False
+vivo_05.jpg;VIVO;VIVO;bairro;Morada do Sol;Morada do Sol;True;96.0;False
+vivo_05.jpg;VIVO;VIVO;cidade;Rio de Janeiro;Rio de Janeiro;True;95.2;False
+vivo_05.jpg;VIVO;VIVO;uf;RJ;RJ;True;91.0;False
+vivo_05.jpg;VIVO;VIVO;cep;17640-538;17640-538;True;96.0;False

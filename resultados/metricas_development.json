@@ -1,0 +1,110 @@
+{
+  "sem_preprocessamento": {
+    "empresa_correta": 66.7,
+    "confianca_media_ocr": 65.0,
+    "acerto_por_campo": {
+      "logradouro": 33.3,
+      "numero": 40.0,
+      "complemento": 73.3,
+      "bairro": 40.0,
+      "cidade": 33.3,
+      "uf": 33.3,
+      "cep": 33.3
+    },
+    "acerto_medio_campos": 41.0,
+    "endereco_completo": 26.7,
+    "por_empresa": {
+      "ENEL": {
+        "acerto_campos": 42.9,
+        "endereco_completo": 20.0
+      },
+      "SABESP": {
+        "acerto_campos": 37.1,
+        "endereco_completo": 20.0
+      },
+      "VIVO": {
+        "acerto_campos": 42.9,
+        "endereco_completo": 40.0
+      }
+    },
+    "sinalizacao": {
+      "erros_sinalizados": 57,
+      "erros_sem_aviso": 5,
+      "acertos_sinalizados_falso_alarme": 2,
+      "acertos_sem_aviso": 41,
+      "percentual_erros_sinalizados": 91.9
+    }
+  },
+  "so_perspectiva": {
+    "empresa_correta": 100.0,
+    "confianca_media_ocr": 91.5,
+    "acerto_por_campo": {
+      "logradouro": 100.0,
+      "numero": 100.0,
+      "complemento": 100.0,
+      "bairro": 100.0,
+      "cidade": 100.0,
+      "uf": 100.0,
+      "cep": 100.0
+    },
+    "acerto_medio_campos": 100.0,
+    "endereco_completo": 100.0,
+    "por_empresa": {
+      "ENEL": {
+        "acerto_campos": 100.0,
+        "endereco_completo": 100.0
+      },
+      "SABESP": {
+        "acerto_campos": 100.0,
+        "endereco_completo": 100.0
+      },
+      "VIVO": {
+        "acerto_campos": 100.0,
+        "endereco_completo": 100.0
+      }
+    },
+    "sinalizacao": {
+      "erros_sinalizados": 0,
+      "erros_sem_aviso": 0,
+      "acertos_sinalizados_falso_alarme": 0,
+      "acertos_sem_aviso": 105,
+      "percentual_erros_sinalizados": 0.0
+    }
+  },
+  "pipeline_completo": {
+    "empresa_correta": 100.0,
+    "confianca_media_ocr": 90.3,
+    "acerto_por_campo": {
+      "logradouro": 100.0,
+      "numero": 100.0,
+      "complemento": 100.0,
+      "bairro": 100.0,
+      "cidade": 100.0,
+      "uf": 100.0,
+      "cep": 100.0
+    },
+    "acerto_medio_campos": 100.0,
+    "endereco_completo": 100.0,
+    "por_empresa": {
+      "ENEL": {
+        "acerto_campos": 100.0,
+        "endereco_completo": 100.0
+      },
+      "SABESP": {
+        "acerto_campos": 100.0,
+        "endereco_completo": 100.0
+      },
+      "VIVO": {
+        "acerto_campos": 100.0,
+        "endereco_completo": 100.0
+      }
+    },
+    "sinalizacao": {
+      "erros_sinalizados": 0,
+      "erros_sem_aviso": 0,
+      "acertos_sinalizados_falso_alarme": 1,
+      "acertos_sem_aviso": 104,
+      "percentual_erros_sinalizados": 0.0
+    }
+  }
+}

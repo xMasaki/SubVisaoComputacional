@@ -1,0 +1,182 @@
+{
+  "enel_01.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Rua Santos Dumont",
+      "numero": "1654",
+      "complemento": "Apto 85",
+      "bairro": "Vila Operária",
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "cep": "82525-174"
+    }
+  },
+  "enel_02.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Travessa Quinze de Novembro",
+      "numero": "2672",
+      "complemento": "",
+      "bairro": "Parque Industrial",
+      "cidade": "Santos",
+      "uf": "SP",
+      "cep": "79971-159"
+    }
+  },
+  "enel_03.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Rua José Bonifácio",
+      "numero": "724",
+      "complemento": "",
+      "bairro": "São José",
+      "cidade": "Goiânia",
+      "uf": "GO",
+      "cep": "19371-669"
+    }
+  },
+  "enel_04.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Rua das Hortênsias",
+      "numero": "2567",
+      "complemento": "Apto 85",
+      "bairro": "Jardim Santa Rita",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "cep": "42669-733"
+    }
+  },
+  "enel_05.jpg": {
+    "empresa": "ENEL",
+    "endereco": {
+      "logradouro": "Travessa São Benedito",
+      "numero": "2710",
+      "complemento": "",
+      "bairro": "Morada do Sol",
+      "cidade": "Vitória",
+      "uf": "ES",
+      "cep": "78206-130"
+    }
+  },
+  "sabesp_01.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Travessa Marechal Deodoro",
+      "numero": "2723",
+      "complemento": "Apto 304",
+      "bairro": "Morada do Sol",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "cep": "82287-070"
+    }
+  },
+  "sabesp_02.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Praça Anita Garibaldi",
+      "numero": "3012",
+      "complemento": "",
+      "bairro": "Jardim das Flores",
+      "cidade": "Londrina",
+      "uf": "PR",
+      "cep": "37014-419"
+    }
+  },
+  "sabesp_03.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Travessa Brasil",
+      "numero": "1903",
+      "complemento": "",
+      "bairro": "Vila Rica",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "69582-000"
+    }
+  },
+  "sabesp_04.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Avenida dos Bandeirantes",
+      "numero": "1713",
+      "complemento": "",
+      "bairro": "Santa Cecília",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "cep": "89832-111"
+    }
+  },
+  "sabesp_05.jpg": {
+    "empresa": "SABESP",
+    "endereco": {
+      "logradouro": "Avenida Quinze de Novembro",
+      "numero": "1671",
+      "complemento": "Casa 2",
+      "bairro": "Jardim Paulista",
+      "cidade": "Niterói",
+      "uf": "RJ",
+      "cep": "99194-596"
+    }
+  },
+  "vivo_01.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Alameda Marechal Deodoro",
+      "numero": "2576",
+      "complemento": "",
+      "bairro": "Vila Esperança",
+      "cidade": "Recife",
+      "uf": "PE",
+      "cep": "37978-736"
+    }
+  },
+  "vivo_02.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Praça dos Bandeirantes",
+      "numero": "2880",
+      "complemento": "Apto 1502",
+      "bairro": "Morada do Sol",
+      "cidade": "Niterói",
+      "uf": "RJ",
+      "cep": "47518-791"
+    }
+  },
+  "vivo_03.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Avenida Castro Alves",
+      "numero": "3322",
+      "complemento": "Casa 1",
+      "bairro": "Vila Operária",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "cep": "72556-438"
+    }
+  },
+  "vivo_04.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Travessa Barão de Mauá",
+      "numero": "2150",
+      "complemento": "Sala 7",
+      "bairro": "Jardim Paulista",
+      "cidade": "Londrina",
+      "uf": "PR",
+      "cep": "92067-513"
+    }
+  },
+  "vivo_05.jpg": {
+    "empresa": "VIVO",
+    "endereco": {
+      "logradouro": "Rua Rio Branco",
+      "numero": "1778",
+      "complemento": "Apto 304",
+      "bairro": "Jardim Paulista",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP",
+      "cep": "73401-628"
+    }
+  }
+}
