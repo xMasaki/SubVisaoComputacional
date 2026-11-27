@@ -2,3 +2,7 @@ Referencia/
 __pycache__/
 *_corrigida.png
 *_preprocessada.png
+*.pyc
+.venv/
+venv/
+.DS_Store

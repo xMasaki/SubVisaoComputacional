@@ -4,7 +4,11 @@ Substitutiva GS - Applied Computer Vision
 
 **Integrante:** Lucas Masaki Nagahama - RM 553084
 
+Repositório: https://github.com/xMasaki/SubVisaoComputacional
+
 Link da aplicação publicada: _(preencher após publicar no Streamlit Community Cloud)_
+
+Relatório técnico: [`Relatorio_Tecnico.pdf`](Relatorio_Tecnico.pdf)
 
 ## O que o projeto faz
 
@@ -59,12 +63,29 @@ python avaliar.py
 streamlit run app.py
 ```
 
+## Resultados
+
+Métricas completas em `resultados/metricas_development.json` e `resultados/metricas_test.json` (as mesmas imagens passam por três variações do pipeline):
+
+| Variação | Empresa correta (test) | Acerto médio dos campos (test) | Endereço completo (test) |
+|---|---|---|---|
+| Sem pré-processamento (sem correção de perspectiva) | 73,3% | 50,5% | 46,7% |
+| Só correção de perspectiva | 100% | 100% | 100% |
+| Pipeline completo (perspectiva + pré-processamento) | 100% | 99,0% | 93,3% |
+
+Observações:
+
+- A correção de perspectiva é o ganho principal: sem ela, o endereço completo acerta menos da metade dos casos.
+- Neste dataset sintético, o pré-processamento adicional não melhorou o resultado no `test` (a variação "só perspectiva" foi igual ou melhor). O erro restante do pipeline completo está no campo cidade, em documentos da ENEL.
+- No pipeline completo, 1 erro no `test` não foi sinalizado como baixa confiança.
+- Como o dataset é sintético, os números não representam fotos reais de comprovantes.
+
 ## Dataset
 
 Todos os documentos são **sintéticos**, com a marca "DOCUMENTO SINTÉTICO", nomes e endereços sorteados (nenhum dado pessoal real). As fotos são simuladas por código com inclinação, perspectiva, enquadramento, iluminação, sombra e ruído variados. Os dois conjuntos usam sementes diferentes e não compartilham documentos.
 
 ## Publicação (Streamlit Community Cloud)
 
-1. Suba o repositório no GitHub como público (sem a pasta `Referencia/`).
+1. O repositório precisa estar público no GitHub (a pasta `Referencia/` fica fora do versionamento pelo `.gitignore`).
 2. Em share.streamlit.io, crie um app apontando para `app.py`.
 3. O arquivo `packages.txt` instala o Tesseract e o idioma português no servidor.
