@@ -2,7 +2,7 @@
 
 Sub GS - Applied Computer Vision
 
-**Integrante:** Lucas Masaki Nagahama - RM 553084
+**Integrante:** Lucas Masaki Nagahama | RM553084
 
 - Repositório: https://github.com/xMasaki/SubVisaoComputacional
 - Aplicação publicada: https://subvisaocomputacional-extracao-endereco.streamlit.app/
